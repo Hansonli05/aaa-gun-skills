@@ -4,10 +4,9 @@
 
 Give your coding agent (Claude Code, Codex) a photo. It models the gun in Blender, textures it, animates the hands, plans the sound and exports to your engine. Scripts **measure the result and reject slop** before you build on it.
 
-<!-- PROOF hero: docs/images/hero.gif, 5 to 8 s of gameplay. Replace the line below. -->
-![A gun made by the scripts in this repo](docs/images/starter.jpg)
+![Shooting, reloading and inspecting an AK in the game](docs/images/hero.webp)
 
-*The starter gun, exactly as the scripts in this repo make it. No hand work.*
+*Real gameplay in Unreal Engine 5, with a gun made this way. The arms are not part of this repo.*
 
 ## Pick a skill
 
@@ -106,7 +105,11 @@ After every check the agent also has to look at the picture. A check only finds 
 | Shotgun inspect: fastest turn | 198 °/s | **752 °/s** |
 | Shotgun inspect: path of the left hand | 0 cm | **66 cm** |
 
-<!-- PROOF game: docs/images/{reload,inspect,burst}.gif, one table row. -->
+**In the game.** Two more guns, recorded in Unreal Engine 5.
+
+| Shoot | Reload | Inspect |
+| --- | --- | --- |
+| ![Submachine gun firing](docs/images/burst.webp) | ![Belt-fed machine gun reload](docs/images/reload.webp) | ![Submachine gun inspect](docs/images/inspect.webp) |
 
 ## Try it without an agent
 
@@ -115,6 +118,8 @@ python skills/gun-modeling/scripts/new_weapon.py Wren --folder guns/Wren
 ```
 
 In about half a minute you have a gray gun in `guns/Wren` that passes both gates. Change the outlines in `Wren.py`, add `--again`, and see what the gates say.
+
+![The starter gun, straight from the scripts](docs/images/starter.jpg)
 
 ## Honest limits
 
