@@ -2,7 +2,7 @@
 
     python rig.py > rig.json        writes the defaults. Change what differs, delete the rest
 
-The file is looked up in this order: --rig where a script offers it, the variable VIEWMODEL_RIG, rig.json in the
+The file is looked up in this order: --rig where a script offers it, the variable GUN_RIG, rig.json in the
 current folder. Without a file the defaults below count.
 """
 import json
@@ -30,7 +30,7 @@ PIVOTS = dict(gun=(0, 0, 0), trigger=(-2.14, 0, -7.43), mag=(6.94, 0, -4.6), mag
 
 
 def load(path=None):
-    path = path or os.environ.get('VIEWMODEL_RIG') or 'rig.json'
+    path = path or os.environ.get('GUN_RIG') or 'rig.json'
     out = json.loads(json.dumps(DEFAULT))
     if Path(path).is_file():
         own = json.loads(Path(path).read_text(encoding='utf-8-sig'))

@@ -1,11 +1,11 @@
 {
-  "name": "viewmodel-forge",
+  "name": "aaa-gun-skills",
   "owner": {
     "name": "Hansonli05"
   },
   "plugins": [
     {
-      "name": "viewmodel-forge",
+      "name": "aaa-gun-skills",
       "source": "./",
       "description": "Skills for first-person game guns, single or as one workflow."
     }

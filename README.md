@@ -1,6 +1,6 @@
-# Viewmodel Forge
+# AAA Gun Skills for AI
 
-**Seven AI skills for first-person guns that don't look AI-generated. Use one, or run the whole workflow.**
+**Make AAA-style first-person guns with AI: model, textures, animations and sound. Seven skills, use one or run them all.**
 
 Give your coding agent (Claude Code, Codex) a photo. It models the gun in Blender, textures it, animates the hands, plans the sound and exports to your engine. Scripts **measure the result and reject slop** before you build on it.
 
@@ -31,8 +31,8 @@ You need Python 3.10 or newer with numpy (`pip install numpy`) and [Blender 5](h
 **Claude Code**
 
 ```
-/plugin marketplace add Hansonli05/viewmodel-forge
-/plugin install viewmodel-forge@viewmodel-forge
+/plugin marketplace add Hansonli05/aaa-gun-skills
+/plugin install aaa-gun-skills@aaa-gun-skills
 ```
 
 **Codex and others:** copy the folders you want from `skills` into the skills folder of your agent, for example `~/.codex/skills`.
@@ -50,7 +50,7 @@ Attach a photo and write what you want. The agent picks the skill.
 | *Pick the best of these 20 gunshot takes.* | gun-sound |
 | *My gun ghosts when I turn in Unreal.* | gun-rendering |
 
-You can also call a skill by name: `/viewmodel-forge:gun-modeling`.
+You can also call a skill by name: `/aaa-gun-skills:gun-modeling`.
 
 ## The full workflow
 
