@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/guns/
+*.blend1
+*.log
+.DS_Store
+*_plan.png

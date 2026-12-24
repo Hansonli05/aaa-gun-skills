@@ -1,0 +1,13 @@
+{
+  "name": "viewmodel-forge",
+  "owner": {
+    "name": "Hansonli05"
+  },
+  "plugins": [
+    {
+      "name": "viewmodel-forge",
+      "source": "./",
+      "description": "Skills for first-person game guns, single or as one workflow."
+    }
+  ]
+}
